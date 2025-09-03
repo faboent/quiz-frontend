@@ -12,7 +12,7 @@ interface QuestionsState {
   deleteQuestion: (id: number) => Promise<void>;
 }
 
-export const useQuestionsStore = create<QuestionsState>((set, get) => ({
+export const useQuestionsStore = create<QuestionsState>((set) => ({
   questions: [],
   isLoading: false,
   error: null,
